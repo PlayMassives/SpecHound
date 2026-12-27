@@ -1,0 +1,14 @@
+SpecHound
+Copyright (c) 2026 the SpecHound developer (see https://spechound.ch). All rights reserved.
+
+SpecHound is not open source. You may download the test version from this page
+and use it free of charge until it expires. You may not sell it, pass on changed
+versions or remove its time limit. Please share the link to this page instead
+of the file.
+
+Third-party components are subject to their own licences. These are installed
+with the program and take precedence for those components. Nothing here limits
+rights that those licences or mandatory law give you.
+
+Terms: https://spechound.ch/terms.html
+Contact: support@spechound.ch
