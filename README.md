@@ -37,7 +37,7 @@ The pictures show sample data.
 - 64-bit Windows 10 or 11, developed and tested on Windows 11. English and German.
 - CPU temperature and power need the signed [PawnIO](https://pawnio.eu/) driver, which the setup installs unless you untick it. Playing with a strict anti-cheat? Flip the “Anti-cheat” switch in the program and SpecHound runs without that driver.
 - Needs administrator rights.
-- The test version runs until about January 25, 2027.
+- The test version runs until February 1, 2027.
 - Your measurements stay on your PC. Details: [privacy notice](https://spechound.ch/privacy.html) and [how SpecHound measures](https://spechound.ch/how-it-works.html).
 
 ## Found a problem?
@@ -65,7 +65,7 @@ SpecHound zeigt dir, was in deinem Windows-PC los ist, erklärt es verständlich
 2. Windows zeigt eventuell eine Warnung, weil das Programm noch nicht signiert ist. Nimm nur die Datei von dieser Seite oder von unserem Discord.
 3. SpecHound mit Windows starten lassen. Die Zeitmaschine braucht etwa 8 Tage, bis sie etwas sagen kann.
 
-Die Testversion ist gratis und läuft bis etwa 25. Januar 2027. Sie braucht Windows 10 oder 11 (64 Bit) und Administratorrechte. Für CPU-Temperatur und -Verbrauch installiert das Setup den signierten Treiber PawnIO, abwählbar. Spielst du mit strengem Anti-Cheat, schalte im Programm «Anti-Cheat» ein, dann läuft SpecHound ohne diesen Treiber.
+Die Testversion ist gratis und läuft bis 1. Februar 2027. Sie braucht Windows 10 oder 11 (64 Bit) und Administratorrechte. Für CPU-Temperatur und -Verbrauch installiert das Setup den signierten Treiber PawnIO, abwählbar. Spielst du mit strengem Anti-Cheat, schalte im Programm «Anti-Cheat» ein, dann läuft SpecHound ohne diesen Treiber.
 
 Fehler gefunden? [Melde ihn hier](https://github.com/PlayMassives/SpecHound/issues), gerne auf Deutsch. Meldungen sind öffentlich, zeig also nichts Privates. Mehr auf [spechound.ch](https://spechound.ch/).
 
